@@ -15,7 +15,9 @@
    "e100_cover": 94,
    "e200_cover": 96,
    "thick": 1,
-   "pre_over_low": 15
+   "pre_over_low": 15,
+   "thick_max": 4,
+   "sat_v7": 96
   }
  },
  "2026-12-05": {
@@ -34,7 +36,9 @@
    "e100_cover": 0,
    "e200_cover": 0,
    "thick": 6,
-   "pre_over_low": 23
+   "pre_over_low": 23,
+   "thick_max": 13,
+   "sat_v7": 0
   }
  },
  "2026-12-06": {
@@ -53,7 +57,9 @@
    "e100_cover": 0,
    "e200_cover": 0,
    "thick": 4,
-   "pre_over_low": 1
+   "pre_over_low": 1,
+   "thick_max": 12,
+   "sat_v7": 0
   }
  },
  "2026-12-07": {
@@ -72,7 +78,9 @@
    "e100_cover": 20,
    "e200_cover": 5,
    "thick": 22,
-   "pre_over_low": 82
+   "pre_over_low": 82,
+   "thick_max": 52,
+   "sat_v7": 13
   }
  },
  "2026-12-08": {
@@ -91,7 +99,9 @@
    "e100_cover": 0,
    "e200_cover": 13,
    "thick": 9,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 19,
+   "sat_v7": 10
   },
   "wall": {
    "warm": 0.089,
@@ -118,7 +128,9 @@
    "e100_cover": 1,
    "e200_cover": 0,
    "thick": 3,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 9,
+   "sat_v7": 1
   },
   "wall": {
    "warm": 0.05,
@@ -145,7 +157,9 @@
    "e100_cover": 0,
    "e200_cover": 0,
    "thick": 6,
-   "pre_over_low": 51
+   "pre_over_low": 51,
+   "thick_max": 13,
+   "sat_v7": 0
   },
   "wall": {
    "warm": 0.049,
@@ -172,7 +186,9 @@
    "e100_cover": 100,
    "e200_cover": 100,
    "thick": 1,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 2,
+   "sat_v7": 98
   },
   "wall": {
    "warm": 0.148,
@@ -199,7 +215,9 @@
    "e100_cover": 100,
    "e200_cover": 100,
    "thick": 4,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 11,
+   "sat_v7": 89
   },
   "wall": {
    "warm": 0.031,
@@ -226,7 +244,9 @@
    "e100_cover": 5,
    "e200_cover": 62,
    "thick": 8,
-   "pre_over_low": 14
+   "pre_over_low": 14,
+   "thick_max": 15,
+   "sat_v7": 24
   },
   "wall": {
    "warm": 0.029,
@@ -253,7 +273,9 @@
    "e100_cover": 64,
    "e200_cover": 95,
    "thick": 12,
-   "pre_over_low": 11
+   "pre_over_low": 11,
+   "thick_max": 34,
+   "sat_v7": 47
   },
   "wall": {
    "warm": 0.064,
@@ -280,7 +302,9 @@
    "e100_cover": 79,
    "e200_cover": 1,
    "thick": 25,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 63,
+   "sat_v7": 37
   },
   "wall": {
    "warm": 0.019,
@@ -307,7 +331,9 @@
    "e100_cover": 93,
    "e200_cover": 20,
    "thick": 6,
-   "pre_over_low": 2
+   "pre_over_low": 2,
+   "thick_max": 17,
+   "sat_v7": 83
   },
   "wall": {
    "warm": 0.032,
@@ -334,7 +360,9 @@
    "e100_cover": 95,
    "e200_cover": 100,
    "thick": 16,
-   "pre_over_low": 0
+   "pre_over_low": 0,
+   "thick_max": 37,
+   "sat_v7": 51
   },
   "wall": {
    "warm": 0.073,
