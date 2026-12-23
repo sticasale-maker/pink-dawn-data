@@ -19,4 +19,8 @@ the pink band just above the sea horizon:
 - `strip`: the sky's actual colour above the horizon over the same window
 - `sat`: Himawari-9 cloud just after sunset and 70 min before it, and the v6 score built from it
 
+`nowcast.json` (since 23 Dec 2026): tonight's sunset satellite check, written by the GitHub Actions workflow
+`sunset-check.yml` every 10 minutes from 3 hours to 50 minutes before sunset (`tools/dusk_nowcast.py`, Himawari-9
+cloud from NOAA's public bucket). `nowcast-log.csv` keeps every check.
+
 Read by the Pink Dawn Workbench (app.viz.net.au/Manly-Swim/dawn_workbench.html).

@@ -1,0 +1,47 @@
+# Sunset satellite check for Manly (23 Dec 2026). Every 10 min the script looks at tonight's sunset; between
+# sunset - 3 h and sunset it scores the newest Himawari-9 scan that starts no later than sunset - 50 min and writes
+# nowcast.json (latest check + the evening's trend) and a row in nowcast-log.csv. Outside that window it does nothing.
+# The workbench (app.viz.net.au/Manly-Swim/dawn_workbench.html) shows it on tonight's sunset card and the top tile.
+# Hours are UTC: 03-11 UTC covers sunset - 3 h to sunset all year (13:00-21:59 AEST / 14:00-22:59 AEDT).
+name: Sunset satellite check
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 3-11 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Test: score one evening (YYYY-MM-DD) on its sunset - 70 min scan'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: sunset-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: pip install --quiet h5py numpy requests tzdata
+      - name: Score the newest scan
+        env:
+          NOWCAST_REPO: .
+          NOWCAST_CSV: nowcast-log.csv
+        # a scan not yet in the archive is normal: never fail the run for it (no failure emails)
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then python -I tools/dusk_nowcast.py "${{ inputs.date }}" --no-git || echo "no check"
+          else python -I tools/dusk_nowcast.py --auto --no-git || echo "no new check this run"; fi
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nowcast.json
+          [ -f nowcast-log.csv ] && git add nowcast-log.csv
+          if git diff --cached --quiet; then echo "unchanged"; exit 0; fi
+          git commit -q -m "Sunset satellite check $(python -c "import json;n=json.load(open('nowcast.json'));print(n['date'],n['scan_local'],'scan: v7',n['sat_v7'],n['label_v7'])")"
+          git pull -q --rebase && git push -q
