@@ -6,7 +6,7 @@
 name: Sunset satellite check
 on:
   schedule:
-    - cron: '7,17,27,37,47,57 3-11 * * *'
+    - cron: '7-59/10 3-11 * * *'
   workflow_dispatch:
     inputs:
       date:
