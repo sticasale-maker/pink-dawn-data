@@ -12,5 +12,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q playwright pillow numpy h5py requests tzdata && python -m playwright install --with-deps chromium
-      - run: HARBOUR_OUT=/tmp/harb/ HARBOUR_CSV=/tmp/harb.csv python tools/harbour_cam.py --now; cat /tmp/harb.csv; cat tools/harbour_cam.log || true
+      - run: pip install -q playwright pillow numpy h5py requests tzdata && python -m playwright install --with-deps chromium chrome
+      - run: HARBOUR_BROWSER=chrome HARBOUR_OUT=/tmp/harb/ HARBOUR_CSV=/tmp/harb.csv python tools/harbour_cam.py --now; cat /tmp/harb.csv; cat tools/harbour_cam.log || true

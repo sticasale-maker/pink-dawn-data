@@ -64,7 +64,7 @@ def capture(path):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         try:
-            b = p.chromium.launch(channel="msedge", headless=True)   # Edge plays YouTube's codecs
+            b = p.chromium.launch(channel=os.environ.get("HARBOUR_BROWSER", "msedge"), headless=True)   # Edge plays YouTube's codecs
         except Exception:
             b = p.chromium.launch(headless=True)
         try:
@@ -82,7 +82,8 @@ def capture(path):
                     page.evaluate("document.querySelector('video').play().catch(()=>{})")
                 time.sleep(1)
             if not ok:
-                return f"not playing {st}"
+                txt = page.inner_text("body")[:160].replace("\n", " / ")
+                return f"not playing {st} page: {txt}"
             page.mouse.move(5, 715)
             time.sleep(4)                                   # let the title bar and controls fade
             page.add_style_tag(content=".ytp-chrome-top,.ytp-chrome-bottom,.ytp-gradient-top,.ytp-gradient-bottom,.ytp-pause-overlay,.ytp-watermark{display:none!important}")
