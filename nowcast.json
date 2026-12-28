@@ -1,44 +1,44 @@
 {
  "date": "2026-12-28",
- "made": "2026-12-28 17:30",
+ "made": "2026-12-28 17:40",
  "sunset": "20:07",
- "scan_utc": "2026-12-28 06:10",
- "scan_local": "17:10",
- "over_low": 16,
+ "scan_utc": "2026-12-28 06:20",
+ "scan_local": "17:20",
+ "over_low": 15,
  "over_cover": 0,
  "e100_cover": 0,
  "e200_cover": 0,
  "screen": 0,
- "thick": 25,
- "thick_max": 60,
+ "thick": 24,
+ "thick_max": 49,
  "west": {
   "w100": {
-   "cloud": 13,
-   "low": 13,
+   "cloud": 12,
+   "low": 12,
    "mid": 0,
    "high": 0,
    "thin": 0
   },
   "w200": {
-   "cloud": 64,
-   "low": 32,
-   "mid": 31,
+   "cloud": 58,
+   "low": 27,
+   "mid": 29,
+   "high": 1,
+   "thin": 9
+  },
+  "w300": {
+   "cloud": 25,
+   "low": 18,
+   "mid": 5,
    "high": 1,
    "thin": 4
   },
-  "w300": {
-   "cloud": 28,
-   "low": 15,
-   "mid": 9,
-   "high": 4,
-   "thin": 14
-  },
   "w400": {
-   "cloud": 9,
-   "low": 2,
-   "mid": 4,
-   "high": 3,
-   "thin": 8
+   "cloud": 10,
+   "low": 3,
+   "mid": 3,
+   "high": 4,
+   "thin": 7
   }
  },
  "sat_v6": 0,
@@ -78,6 +78,17 @@
    "label_v7": "Faint glow",
    "thick_max": 60,
    "over_low": 16
+  },
+  {
+   "scan_utc": "2026-12-28 06:20",
+   "scan_local": "17:20",
+   "made": "2026-12-28 17:40",
+   "sat_v6": 0,
+   "label_v6": "Faint glow",
+   "sat_v7": 0,
+   "label_v7": "Faint glow",
+   "thick_max": 49,
+   "over_low": 15
   }
  ]
 }
