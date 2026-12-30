@@ -1,30 +1,30 @@
 {
  "date": "2026-12-30",
- "made": "2026-12-30 17:10",
+ "made": "2026-12-30 17:20",
  "sunset": "20:08",
- "scan_utc": "2026-12-30 05:40",
- "scan_local": "16:40",
- "over_low": 33,
- "over_cover": 60,
- "e100_cover": 44,
- "e200_cover": 1,
- "screen": 60,
- "thick": 1,
- "thick_max": 2,
+ "scan_utc": "2026-12-30 06:00",
+ "scan_local": "17:00",
+ "over_low": 61,
+ "over_cover": 27,
+ "e100_cover": 29,
+ "e200_cover": 16,
+ "screen": 29,
+ "thick": 4,
+ "thick_max": 11,
  "west": {
   "w100": {
-   "cloud": 86,
-   "low": 5,
-   "mid": 22,
-   "high": 59,
-   "thin": 68
+   "cloud": 75,
+   "low": 17,
+   "mid": 21,
+   "high": 37,
+   "thin": 38
   },
   "w200": {
-   "cloud": 18,
-   "low": 1,
-   "mid": 1,
-   "high": 15,
-   "thin": 16
+   "cloud": 25,
+   "low": 5,
+   "mid": 2,
+   "high": 18,
+   "thin": 14
   },
   "w300": {
    "cloud": 0,
@@ -41,10 +41,10 @@
    "thin": 0
   }
  },
- "sat_v6": 40,
- "label_v6": "Possible",
- "sat_v7": 39,
- "label_v7": "Possible",
+ "sat_v6": 11,
+ "label_v6": "Unlikely",
+ "sat_v7": 10,
+ "label_v7": "Unlikely",
  "checks": [
   {
    "scan_utc": "2026-12-30 05:40",
@@ -56,6 +56,17 @@
    "label_v7": "Possible",
    "thick_max": 2,
    "over_low": 33
+  },
+  {
+   "scan_utc": "2026-12-30 06:00",
+   "scan_local": "17:00",
+   "made": "2026-12-30 17:20",
+   "sat_v6": 11,
+   "label_v6": "Unlikely",
+   "sat_v7": 10,
+   "label_v7": "Unlikely",
+   "thick_max": 11,
+   "over_low": 61
   }
  ]
 }
