@@ -1,49 +1,49 @@
 {
  "date": "2026-12-31",
- "made": "2026-12-31 17:10",
+ "made": "2026-12-31 17:20",
  "sunset": "20:08",
- "scan_utc": "2026-12-31 05:50",
- "scan_local": "16:50",
- "over_low": 2,
- "over_cover": 98,
- "e100_cover": 72,
+ "scan_utc": "2026-12-31 06:00",
+ "scan_local": "17:00",
+ "over_low": 1,
+ "over_cover": 99,
+ "e100_cover": 65,
  "e200_cover": 100,
  "screen": 100,
- "thick": 31,
- "thick_max": 65,
+ "thick": 29,
+ "thick_max": 49,
  "west": {
   "w100": {
    "cloud": 100,
    "low": 0,
-   "mid": 4,
-   "high": 96,
-   "thin": 19
+   "mid": 9,
+   "high": 91,
+   "thin": 33
   },
   "w200": {
    "cloud": 88,
-   "low": 36,
-   "mid": 27,
+   "low": 25,
+   "mid": 40,
    "high": 24,
-   "thin": 23
+   "thin": 39
   },
   "w300": {
-   "cloud": 54,
-   "low": 32,
-   "mid": 13,
-   "high": 8,
-   "thin": 29
+   "cloud": 53,
+   "low": 28,
+   "mid": 15,
+   "high": 11,
+   "thin": 32
   },
   "w400": {
-   "cloud": 88,
-   "low": 12,
-   "mid": 40,
-   "high": 36,
-   "thin": 84
+   "cloud": 83,
+   "low": 20,
+   "mid": 35,
+   "high": 28,
+   "thin": 66
   }
  },
- "sat_v6": 67,
+ "sat_v6": 70,
  "label_v6": "Likely",
- "sat_v7": 34,
+ "sat_v7": 50,
  "label_v7": "Possible",
  "checks": [
   {
@@ -56,6 +56,17 @@
    "label_v7": "Possible",
    "thick_max": 65,
    "over_low": 2
+  },
+  {
+   "scan_utc": "2026-12-31 06:00",
+   "scan_local": "17:00",
+   "made": "2026-12-31 17:20",
+   "sat_v6": 70,
+   "label_v6": "Likely",
+   "sat_v7": 50,
+   "label_v7": "Possible",
+   "thick_max": 49,
+   "over_low": 1
   }
  ]
 }
